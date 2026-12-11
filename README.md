@@ -320,3 +320,7 @@ this wouldn't exist without the wonderful work behind [Quickshell](https://quick
 - [MonkeyType](https://monkeytype.com/) - 187 community themes. colors were derived from MonkeyType's theme palette. all credit goes to the original theme creators and the MonkeyType community contributors.
 
 thank you all.
+
+## license
+
+the code in this repo is [MIT](LICENSE) licensed. the color palettes in `theme-switcher/themes.json` come from other projects and stay under their original licenses: Tokyo Night and Catppuccin (MIT), Bearded Theme and MonkeyType (GPL-3.0). see the acknowledgments above.
